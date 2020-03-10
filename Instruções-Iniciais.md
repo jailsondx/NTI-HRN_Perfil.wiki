@@ -1,4 +1,4 @@
-Welcome to the NTI-HRN_Perfil wiki!
+Bem Vindo ao WIKI do Repositório NTI-HRN_Perfil!
 A funcionalidade base desse script é para uso na planilha: Chamados Geral 20XX no Google Drive do NTI/HRN.
 
 Necessário uma aba com o nome **Todos** e outra com o nome **LOCALIZAÇÃO**.
